@@ -1,0 +1,1000 @@
+<s> Hilda-Grudge Gemcutter </s>
+<s> Korin </s>
+<s> Vorstag-Coal Mithrilhand </s>
+<s> Ulgrim-Broad Stormbrow </s>
+<s> Kazrik Darkpick </s>
+<s> Zagrim </s>
+<s> Stigrim Emberforge </s>
+<s> Wulfram </s>
+<s> Ulgrim Emberforge </s>
+<s> Otta Sson </s>
+<s> Korin-Anvil Deepdelver </s>
+<s> Balin Gemcutter </s>
+<s> Eira Anvilbearer </s>
+<s> Ulgrim Grim </s>
+<s> Norin Rockbeard </s>
+<s> Korin Runeaxe </s>
+<s> Stigrim Rockbearer </s>
+<s> Sigrid </s>
+<s> Hadrin Emberforge </s>
+<s> Tordek </s>
+<s> Otta Hammer </s>
+<s> Stigrim </s>
+<s> Thorin Stride </s>
+<s> Yorvik-Forge Mithrilhand </s>
+<s> Otta Emberthane </s>
+<s> Otta-Storm Runeaxe </s>
+<s> Eira Forgeheart </s>
+<s> Fara-Rune Runeaxe </s>
+<s> Thorin Runeaxe </s>
+<s> Vorstag-Grudge Kegsplitter </s>
+<s> Marnir Bouldersson </s>
+<s> Varrik Coalborn </s>
+<s> Lorin-Brow Tunnelborn </s>
+<s> Dwalin-Grudge Ironfist </s>
+<s> Bofri </s>
+<s> Lorin Fist </s>
+<s> Varrik Frostshield </s>
+<s> Sigrid the Stout </s>
+<s> Varrik Hammersson </s>
+<s> Runa-Shield Tunnelborn </s>
+<s> Zagrim II </s>
+<s> Grimli Hammer </s>
+<s> Dwalin-Stout Earthborn </s>
+<s> Vorstag Brow </s>
+<s> Bofri helmshaper </s>
+<s> Zagrim the Bold </s>
+<s> Ulgrim Beardbearer </s>
+<s> Ulgrim Shield </s>
+<s> Varrik Hammer </s>
+<s> Dorin </s>
+<s> Bruni Anvilstride </s>
+<s> Dorin the Bold </s>
+<s> Korin-Earth Hammerfall </s>
+<s> Dorin Axe </s>
+<s> Norin helmfist </s>
+<s> Ulgrim Ironhelm </s>
+<s> Hilda Grudgebraid </s>
+<s> Marnir-Iron Deepdelver </s>
+<s> Fara Broadhammer </s>
+<s> Gorin Gemcutter </s>
+<s> Marnir </s>
+<s> Tordek III </s>
+<s> Lorin Ironborn </s>
+<s> Norin Tunnelborn </s>
+<s> Norin </s>
+<s> Varrik </s>
+<s> Vorstag Orehelm </s>
+<s> Yorvik Fist </s>
+<s> Runa Broadhammer </s>
+<s> Varrik-Rune Coalbraid </s>
+<s> Zagrim Boulderstride </s>
+<s> Bofri the Stout </s>
+<s> Tordek Gemcutter </s>
+<s> Tordek Forgeshaper </s>
+<s> Wulfram Stonewarden </s>
+<s> Balin Stonewarden </s>
+<s> Norin Bearer </s>
+<s> Ulgrim Oreshaper </s>
+<s> Dorin the Stout </s>
+<s> Tordek Deepdelver </s>
+<s> Norin-Beard Boulderstride </s>
+<s> Varrik Deepdelver </s>
+<s> Thorin Boulderstride </s>
+<s> Runa Grim </s>
+<s> Varrik Frostshield the Stout </s>
+<s> Eira </s>
+<s> Gorin Gemcutter III </s>
+<s> Marnir-Frost Anvilheart </s>
+<s> Thorin </s>
+<s> Hilda Born </s>
+<s> Grimli Braid </s>
+<s> Marnir Beardhammer </s>
+<s> Otta-Broad Coalbraid </s>
+<s> Tordek-Earth Frostshield </s>
+<s> Runa Braid </s>
+<s> Runa </s>
+<s> Fara Emberborn </s>
+<s> Marnir III </s>
+<s> Zagrim Shield </s>
+<s> Balin Rockmantle </s>
+<s> Runa Ironfist </s>
+<s> Zagrim Mantle </s>
+<s> Orik Oregrim </s>
+<s> Otta Darkbeard </s>
+<s> Rurik Beardbearer </s>
+<s> Kazrik </s>
+<s> Bofri Brow </s>
+<s> Kazrik Mantle </s>
+<s> Zagrim Browhelm </s>
+<s> Helja-Frost Ironfist </s>
+<s> Ulgrim Hammer </s>
+<s> Ulgrim-Forge Darkpick </s>
+<s> Yorvik Stonewarden </s>
+<s> Gorin Earthborn </s>
+<s> Runa Fall </s>
+<s> Bryn Alebraider </s>
+<s> Stigrim Helm </s>
+<s> Ulgrim-Grudge Darkpick </s>
+<s> Balin Thane </s>
+<s> Kazrik Brightdelver </s>
+<s> Marnir Boulderstride </s>
+<s> Bruni Broadfall </s>
+<s> Sigrid Gemcutter </s>
+<s> Sigrid Thane </s>
+<s> Yorvik Hammer </s>
+<s> Dorin II </s>
+<s> Fara Rik </s>
+<s> Varrik Pick </s>
+<s> Zagrim III </s>
+<s> Hilda Tunnelborn </s>
+<s> Thorin Emberforge </s>
+<s> Bofri Stone-axebraid </s>
+<s> Sigrid the Stout </s>
+<s> Lorin </s>
+<s> Fara Brow </s>
+<s> Runa son </s>
+<s> Balin Gemcutter II </s>
+<s> Orik-Gold Ironfist </s>
+<s> Grimli Deepborn </s>
+<s> Runa Oreheart </s>
+<s> Fundin-Bright Alebraider </s>
+<s> Tordek Stonedelver </s>
+<s> Thorin III </s>
+<s> Marnir Pick </s>
+<s> Sigrid-Rock Hammerfall </s>
+<s> Varrik the Bold </s>
+<s> Norin Rockmantle </s>
+<s> Varrik the Bold </s>
+<s> Kazrik-Storm Rockmantle </s>
+<s> Vorstag Dottir </s>
+<s> Vorstag Delver </s>
+<s> Wulfram-Stout Ironfist </s>
+<s> Kazrik-Rock Runeaxe </s>
+<s> Hilda-Beard Stonehelm </s>
+<s> Thorin Sson </s>
+<s> Dorin-Coal Anvilheart </s>
+<s> Vorstag Stride </s>
+<s> Orik </s>
+<s> Korin Brow </s>
+<s> Rurik Thane </s>
+<s> Balin </s>
+<s> Gorin Goldforge </s>
+<s> Helja Browhammer </s>
+<s> Bruni Axe </s>
+<s> Fara Ironfist </s>
+<s> Orik Stonewarden </s>
+<s> Eira Kegsplitter </s>
+<s> Yorvik Boulderborn </s>
+<s> Ulgrim-Earth Goldbeard </s>
+<s> Lorin Breaker </s>
+<s> Dwalin-Beard Hammerfall </s>
+<s> Dwalin-Gold Stonewarden </s>
+<s> Fara Emberforge </s>
+<s> Kazrik Stormbrow </s>
+<s> Fara Fist </s>
+<s> Hilda </s>
+<s> Fara </s>
+<s> Grimli Orefist </s>
+<s> Sigrid Anvilheart </s>
+<s> Hadrin </s>
+<s> Tordek-Grudge Kegsplitter </s>
+<s> Balin Mithrilhand </s>
+<s> Tordek-Stone Ironfist </s>
+<s> Bruni Braid </s>
+<s> Bofri Stormbraid </s>
+<s> Runa the Bold </s>
+<s> Dwalin Runeshield </s>
+<s> Vorstag Gemcutter </s>
+<s> Rurik-Ore Tunnelborn </s>
+<s> Thorin Stonewarden </s>
+<s> Fundin Stonehelm </s>
+<s> Helja-Beard Tunnelborn </s>
+<s> Rurik Stonepick </s>
+<s> Otta Ironfist </s>
+<s> Hadrin-Gold Earthborn </s>
+<s> Zagrim Sson </s>
+<s> Varrik Fall </s>
+<s> Runa Grudgestride </s>
+<s> Varrik Runehammer </s>
+<s> Rurik </s>
+<s> Gorin Grudgebearer </s>
+<s> Otta </s>
+<s> Bofri-Boulder Hammerfall </s>
+<s> Lorin Grip </s>
+<s> Sigrid Born </s>
+<s> Fundin Brow </s>
+<s> Orik Tunnelborn </s>
+<s> Norin Anvilheart </s>
+<s> Runa Beard </s>
+<s> Gorin </s>
+<s> Runa the Stout </s>
+<s> Rurik-Boulder Boulderstride </s>
+<s> Fundin </s>
+<s> Korin-helm Stonehelm </s>
+<s> Hadrin Stormbrow </s>
+<s> Grimli Stonehelm </s>
+<s> Hadrin Brightbeard </s>
+<s> Yorvik </s>
+<s> Korin Alebraider </s>
+<s> Yorvik Hammer son </s>
+<s> Orik-Ore Deepdelver </s>
+<s> Thorin III </s>
+<s> Runa Shaper </s>
+<s> Otta-Earth Goldbeard </s>
+<s> Orik Earthbraid </s>
+<s> Fara Stonewarden </s>
+<s> Bofri Braid </s>
+<s> Varrik Tunnelborn </s>
+<s> Zagrim-Bright Emberforge </s>
+<s> Marnir Stormbrow </s>
+<s> Norin the Stout </s>
+<s> Wulfram Heart </s>
+<s> Fundin Fall </s>
+<s> Bryn-Rune Hammerfall </s>
+<s> Hilda Coalgrim </s>
+<s> Fundin Rik </s>
+<s> Balin Grudgebraid </s>
+<s> Dorin Heart </s>
+<s> Bofri Delver </s>
+<s> Zagrim Shieldbraid </s>
+<s> Bryn-Frost Goldbeard </s>
+<s> Gorin-Rock Darkpick </s>
+<s> Bofri the Stout </s>
+<s> Balin Mantle </s>
+<s> Lorin the Stout </s>
+<s> Yorvik-Frost Anvilheart </s>
+<s> Lorin-Rune Alebraider </s>
+<s> Norin Ironmantle </s>
+<s> Hadrin Ironfist </s>
+<s> Vorstag Boulderborn </s>
+<s> Hadrin the Bold </s>
+<s> Marnir Deepaxe </s>
+<s> Norin II </s>
+<s> Norin the Stout </s>
+<s> Fundin Dottir </s>
+<s> Tordek-Stone Oreshaper </s>
+<s> Stigrim Earthborn </s>
+<s> Korin Deeppick </s>
+<s> Tordek Darkpick </s>
+<s> Dorin-Broad Emberforge </s>
+<s> Stigrim Breaker </s>
+<s> Rurik-Broad Stormbrow </s>
+<s> Vorstag </s>
+<s> Lorin-Hammer Alebraider </s>
+<s> Varrik III </s>
+<s> Stigrim son </s>
+<s> Vorstag Deepdelver </s>
+<s> Stigrim Stormbrow </s>
+<s> Lorin-Boulder Darkpick </s>
+<s> Fara II </s>
+<s> Stigrim Grudgeaxe </s>
+<s> Sigrid the Bold </s>
+<s> Rurik Forgebearer </s>
+<s> Balin Anvilheart </s>
+<s> Stigrim-Ember Grudgebearer </s>
+<s> Bryn Goldbeard </s>
+<s> Eira-Dark Earthborn </s>
+<s> Bryn Kegsplitter </s>
+<s> Marnir Shieldbrow </s>
+<s> Zagrim-Stone-axe Anvilheart </s>
+<s> Hadrin III </s>
+<s> Dorin son </s>
+<s> Korin Goldbeard </s>
+<s> Grimli Hammerbearer </s>
+<s> Varrik II </s>
+<s> Dwalin </s>
+<s> Kazrik Runeaxe </s>
+<s> Ulgrim-Anvil Frostshield </s>
+<s> Dwalin the Bold </s>
+<s> Fara Anvilfall </s>
+<s> Gorin son </s>
+<s> Orik Deepdelver </s>
+<s> Thorin III </s>
+<s> Lorin II </s>
+<s> Eira-Iron Oreshaper </s>
+<s> Helja Rockmantle </s>
+<s> Norin-helm Goldbeard </s>
+<s> Bryn-Stout Emberforge </s>
+<s> Eira-Rock Rockmantle </s>
+<s> Dorin Axe son </s>
+<s> Tordek-Anvil Oreshaper </s>
+<s> Norin Thane </s>
+<s> Bruni </s>
+<s> Sigrid Anvilheart III </s>
+<s> Lorin Anvilheart </s>
+<s> Stigrim son </s>
+<s> Ulgrim-Deep Mithrilhand </s>
+<s> Bofri Thane </s>
+<s> Dwalin-Rune Runeaxe </s>
+<s> Yorvik the Bold </s>
+<s> Norin Emberforge </s>
+<s> Wulfram son </s>
+<s> Marnir son </s>
+<s> Vorstag Grudgebearer </s>
+<s> Vorstag Kegsplitter </s>
+<s> Varrik Heart </s>
+<s> Ulgrim-Hammer Stonewarden </s>
+<s> Sigrid Hammerstride </s>
+<s> Bruni Anvilheart </s>
+<s> Norin son </s>
+<s> Kazrik Mithrilhand </s>
+<s> Hadrin III </s>
+<s> Hadrin Orefist </s>
+<s> Fundin III </s>
+<s> Vorstag III </s>
+<s> Runa son </s>
+<s> Helja </s>
+<s> Dwalin Grip </s>
+<s> Bryn-Deep Boulderstride </s>
+<s> Varrik Grip </s>
+<s> Sigrid Grudgebearer </s>
+<s> Stigrim Emberaxe </s>
+<s> Balin the Bold </s>
+<s> Helja Stonehelm </s>
+<s> Marnir Braid </s>
+<s> Kazrik Stonewarden </s>
+<s> Dorin Anvilpick </s>
+<s> Runa Beardstride </s>
+<s> Eira Beard </s>
+<s> Korin Ironfist </s>
+<s> Kazrik Pick </s>
+<s> Yorvik Frostrik </s>
+<s> Vorstag Gemcutter II </s>
+<s> Fundin-Grudge Runehammer </s>
+<s> Rurik Breaker </s>
+<s> Ulgrim Frostshield </s>
+<s> Varrik II </s>
+<s> Varrik Darkpick </s>
+<s> Ulgrim-Shield Gemcutter </s>
+<s> Kazrik Runegrim </s>
+<s> Norin the Bold </s>
+<s> Zagrim Rockgrim </s>
+<s> Dorin-Rune Stonewarden </s>
+<s> Fundin Rockmantle </s>
+<s> Stigrim Grudgebearer </s>
+<s> Yorvik Braid </s>
+<s> Bryn Stride </s>
+<s> Runa Born </s>
+<s> Wulfram Axe </s>
+<s> Fara Mantle </s>
+<s> Zagrim Axe </s>
+<s> Grimli Stormsson </s>
+<s> Balin-Stout Frostshield </s>
+<s> Balin-Forge Stonehelm </s>
+<s> Balin Rockmantle son </s>
+<s> Tordek Darkfall </s>
+<s> Bruni-Rune Rockmantle </s>
+<s> Wulfram Hammerfall </s>
+<s> Otta III </s>
+<s> Hadrin Grudgehammer </s>
+<s> Sigrid the Stout </s>
+<s> Sigrid Shaper </s>
+<s> Orik Darkpick </s>
+<s> Grimli Mithrilhand </s>
+<s> Dwalin-Shield Oreshaper </s>
+<s> Bryn Broaddelver </s>
+<s> Balin the Bold </s>
+<s> Gorin Boulderborn </s>
+<s> Dorin Rockmantle </s>
+<s> Dorin the Stout </s>
+<s> Orik Forgeforge </s>
+<s> Gorin Emberforge </s>
+<s> Hilda Coalbraid </s>
+<s> Sigrid-Frost Deepdelver </s>
+<s> Norin the Bold </s>
+<s> Kazrik Goldbeard </s>
+<s> Stigrim Pick </s>
+<s> Ulgrim Forgebreaker </s>
+<s> Grimli Fall </s>
+<s> Dwalin Bearer </s>
+<s> Balin Forgegrim </s>
+<s> Vorstag Grudgedelver </s>
+<s> Dorin-Broad Runeaxe </s>
+<s> Ulgrim Thane </s>
+<s> Thorin Brow </s>
+<s> Marnir Beard </s>
+<s> Fara-Ore Hammerfall </s>
+<s> Fara Frostbraid </s>
+<s> Varrik Helm </s>
+<s> Ulgrim Mantle </s>
+<s> Fara the Bold </s>
+<s> Stigrim Ironfist </s>
+<s> Kazrik Hammershaper </s>
+<s> Kazrik Oreshaper </s>
+<s> Varrik-Storm Darkpick </s>
+<s> Dwalin-Shield Goldbeard </s>
+<s> Balin-Iron Runehammer </s>
+<s> Marnir-Ember Stonewarden </s>
+<s> Yorvik-Deep Frostshield </s>
+<s> Fundin-Stone-axe Gemcutter </s>
+<s> Fara-Stout Darkpick </s>
+<s> Dwalin-Ember Emberforge </s>
+<s> Runa III </s>
+<s> Thorin Heart </s>
+<s> Vorstag Thane </s>
+<s> Balin Kegsplitter </s>
+<s> Fundin-Boulder Runehammer </s>
+<s> Korin the Bold </s>
+<s> Hilda Darkgrip </s>
+<s> Bryn </s>
+<s> Kazrik-Rock Earthborn </s>
+<s> Bryn Delver </s>
+<s> Gorin Earthborn III </s>
+<s> Kazrik-Rune Deepdelver </s>
+<s> Dorin Stormpick </s>
+<s> Gorin Darkpick </s>
+<s> Bryn Hammer </s>
+<s> Grimli-Brow Stonehelm </s>
+<s> Lorin Sson </s>
+<s> Thorin Shieldbreaker </s>
+<s> Thorin Brightthane </s>
+<s> Dorin-Coal Stormbrow </s>
+<s> Grimli </s>
+<s> Thorin Forge </s>
+<s> Balin Anvilheart II </s>
+<s> Fundin III </s>
+<s> Bofri son </s>
+<s> Bryn the Bold </s>
+<s> Bryn Pick </s>
+<s> Bofri Boulderstride </s>
+<s> Korin Pick </s>
+<s> Hilda Grudgebearer </s>
+<s> Ulgrim </s>
+<s> Kazrik Coalbraid </s>
+<s> Dwalin Oreshaper </s>
+<s> Fundin the Stout </s>
+<s> Orik Coalbraid </s>
+<s> Bruni-Frost Rockmantle </s>
+<s> Helja Rik </s>
+<s> Thorin III </s>
+<s> Yorvik Deepforge </s>
+<s> Gorin Grudgebearer son </s>
+<s> Grimli Brow </s>
+<s> Runa son </s>
+<s> Grimli Oreshaper </s>
+<s> Orik II </s>
+<s> Marnir Anvilheart </s>
+<s> Dorin Hammerborn </s>
+<s> Helja Brightthane </s>
+<s> Marnir the Bold </s>
+<s> Sigrid son </s>
+<s> Ulgrim-Hammer Anvilheart </s>
+<s> Otta the Stout </s>
+<s> Lorin the Stout </s>
+<s> Lorin-Beard Ironfist </s>
+<s> Stigrim-Rock Emberforge </s>
+<s> Yorvik-Ore Runeaxe </s>
+<s> Hilda II </s>
+<s> Tordek Alebraider </s>
+<s> Stigrim Stone-axeborn </s>
+<s> Dorin-Frost Stonewarden </s>
+<s> Wulfram-Anvil Anvilheart </s>
+<s> Norin Oremantle </s>
+<s> Hadrin Deepdelver </s>
+<s> Eira Froststride </s>
+<s> Hilda Fall </s>
+<s> Ulgrim Stone-axeaxe </s>
+<s> Hilda II </s>
+<s> Kazrik Grip </s>
+<s> Korin Mithrilhand </s>
+<s> Rurik son </s>
+<s> Varrik Runefall </s>
+<s> Fundin the Stout </s>
+<s> Varrik II </s>
+<s> Tordek Helm </s>
+<s> Sigrid-Beard Kegsplitter </s>
+<s> Tordek Stonemantle </s>
+<s> Bruni Tunnelborn </s>
+<s> Eira Frostshield </s>
+<s> Wulfram-Grudge Frostshield </s>
+<s> Tordek-helm Darkpick </s>
+<s> Grimli Born </s>
+<s> Hadrin Goldbeard </s>
+<s> Marnir Anvilshaper </s>
+<s> Eira Hammerfall </s>
+<s> Bruni-Deep Coalbraid </s>
+<s> Korin Beard </s>
+<s> Norin son </s>
+<s> Runa III </s>
+<s> Orik Mantle </s>
+<s> Rurik-Brow Frostshield </s>
+<s> Bryn Browhammer </s>
+<s> Otta the Stout </s>
+<s> Hilda-Beard Alebraider </s>
+<s> Lorin Coalbraid </s>
+<s> Thorin son </s>
+<s> Dwalin Boulderstride </s>
+<s> Rurik Mantle </s>
+<s> Hadrin son </s>
+<s> Eira Frostshield III </s>
+<s> Bryn Frostshield </s>
+<s> Balin Stormbrow </s>
+<s> Sigrid the Bold </s>
+<s> Bofri Helm </s>
+<s> Kazrik Delver </s>
+<s> Thorin-Earth Runeaxe </s>
+<s> Tordek Beard </s>
+<s> Bofri Axe </s>
+<s> Grimli Sson </s>
+<s> Bruni Mantle </s>
+<s> Kazrik II </s>
+<s> Bofri Frostsson </s>
+<s> Norin Ironbraid </s>
+<s> Varrik Pick son </s>
+<s> Wulfram Stonehelm </s>
+<s> Vorstag Alebraider </s>
+<s> Tordek Earthpick </s>
+<s> Wulfram Hammer </s>
+<s> Zagrim Emberbrow </s>
+<s> Eira the Stout </s>
+<s> Ulgrim-Ember Goldbeard </s>
+<s> Gorin Axe </s>
+<s> Bruni-Beard Hammerfall </s>
+<s> Rurik the Bold </s>
+<s> Thorin son </s>
+<s> Vorstag Anvilheart </s>
+<s> Tordek Ironfist </s>
+<s> Lorin Browthane </s>
+<s> Helja-Beard Tunnelborn the Stout </s>
+<s> Wulfram Ironfist </s>
+<s> Rurik Beardfist </s>
+<s> Hadrin Frostshield </s>
+<s> Runa Anvilheart </s>
+<s> Bofri son </s>
+<s> Bruni-Ore Coalbraid </s>
+<s> Wulfram Born </s>
+<s> Vorstag Stoneforge </s>
+<s> Gorin the Stout </s>
+<s> Helja Sson </s>
+<s> Bruni son </s>
+<s> Korin Darkpick </s>
+<s> Wulfram Stoutbrow </s>
+<s> Gorin Hammer </s>
+<s> Sigrid Anvilheart the Stout </s>
+<s> Varrik son </s>
+<s> Zagrim Mithrilhand </s>
+<s> Wulfram-Stout Mithrilhand </s>
+<s> Bryn-Gold Alebraider </s>
+<s> Bryn-Frost Stonehelm </s>
+<s> Fara Grim </s>
+<s> Norin Hammersson </s>
+<s> Marnir-Frost Darkpick </s>
+<s> Lorin Born </s>
+<s> Otta the Bold </s>
+<s> Otta Broadbeard </s>
+<s> Dwalin-Brow Hammerfall </s>
+<s> Hilda Bearer </s>
+<s> Hadrin III </s>
+<s> Vorstag-Brow Emberforge </s>
+<s> Bofri son </s>
+<s> Fundin Shieldgrim </s>
+<s> Fundin Brow son </s>
+<s> Bofri-Rock Boulderstride </s>
+<s> Varrik Frostbrow </s>
+<s> Grimli Frostshield </s>
+<s> Zagrim-Earth Runehammer </s>
+<s> Marnir Dottir </s>
+<s> Orik Beard </s>
+<s> Dwalin Emberstride </s>
+<s> Wulfram-Grudge Oreshaper </s>
+<s> Tordek III </s>
+<s> Ulgrim II </s>
+<s> Vorstag-Beard Anvilheart </s>
+<s> Balin Bearer </s>
+<s> Stigrim the Stout </s>
+<s> Ulgrim Runebearer </s>
+<s> Dwalin-Gold Runehammer </s>
+<s> Eira Rockmantle </s>
+<s> Helja III </s>
+<s> Bruni Stormstride </s>
+<s> Tordek-Earth Grudgebearer </s>
+<s> Stigrim II </s>
+<s> Orik Goldbeard </s>
+<s> Hilda-Iron Runeaxe </s>
+<s> Sigrid Beard </s>
+<s> Dorin Browborn </s>
+<s> Bofri-Stone Frostshield </s>
+<s> Orik Tunnelborn II </s>
+<s> Hadrin Emberbearer </s>
+<s> Helja the Bold </s>
+<s> Wulfram-Bright Ironfist </s>
+<s> Vorstag Dottir son </s>
+<s> Sigrid Grim </s>
+<s> Yorvik-helm Stonehelm </s>
+<s> Fundin Rocksson </s>
+<s> Dorin-Coal Coalbraid </s>
+<s> Korin Heart </s>
+<s> Sigrid-Earth Stonehelm </s>
+<s> Lorin Anvilheart the Bold </s>
+<s> Marnir Broadbeard </s>
+<s> Stigrim-Ember Anvilheart </s>
+<s> Runa Tunnelborn </s>
+<s> Varrik Delver </s>
+<s> Gorin-Frost Gemcutter </s>
+<s> Runa the Bold </s>
+<s> Marnir Coalbraid </s>
+<s> Eira Beardfist </s>
+<s> Runa Fall II </s>
+<s> Gorin Orefall </s>
+<s> Thorin-Stone Goldbeard </s>
+<s> Norin II </s>
+<s> Rurik Ironmantle </s>
+<s> Eira Oreborn </s>
+<s> Bofri the Stout </s>
+<s> Lorin Mantle </s>
+<s> Dorin III </s>
+<s> Orik Stonehelm </s>
+<s> Ulgrim Forgesson </s>
+<s> Zagrim-Ore Boulderstride </s>
+<s> Runa Helm </s>
+<s> Fundin Hammerfall </s>
+<s> Ulgrim-Forge Alebraider </s>
+<s> Zagrim Pick </s>
+<s> Runa Delver </s>
+<s> Yorvik-Rock Grudgebearer </s>
+<s> Dorin Brow </s>
+<s> Kazrik-Gold Gemcutter </s>
+<s> Hilda Stouthelm </s>
+<s> Bruni the Bold </s>
+<s> Fara son </s>
+<s> Varrik-Deep Tunnelborn </s>
+<s> Sigrid Anvilbraid </s>
+<s> Bofri Grudgebraid </s>
+<s> Gorin-Iron Stonewarden </s>
+<s> Korin-Brow Earthborn </s>
+<s> Orik Rockaxe </s>
+<s> Sigrid Stone-axethane </s>
+<s> Hadrin II </s>
+<s> Eira the Stout </s>
+<s> Dorin Pick </s>
+<s> Runa Goldbeard </s>
+<s> Norin son </s>
+<s> Kazrik-Dark Stonewarden </s>
+<s> Marnir son </s>
+<s> Bryn Gemcutter </s>
+<s> Kazrik Stoutgrip </s>
+<s> Varrik Alebraider </s>
+<s> Hadrin Sson </s>
+<s> Vorstag Emberforge </s>
+<s> Stigrim son </s>
+<s> Grimli-Rune Rockmantle </s>
+<s> Balin Coalforge </s>
+<s> Rurik Darkthane </s>
+<s> Hadrin son </s>
+<s> Korin Coalborn </s>
+<s> Dwalin III </s>
+<s> Rurik Earthaxe </s>
+<s> Vorstag Ironmantle </s>
+<s> Zagrim Grudgefist </s>
+<s> Rurik Hammerfall </s>
+<s> Balin Dottir </s>
+<s> Bofri the Stout </s>
+<s> Runa Stoutsson </s>
+<s> Stigrim III </s>
+<s> Sigrid Coalbraid </s>
+<s> Kazrik Beard </s>
+<s> Hadrin Browfist </s>
+<s> Dwalin II </s>
+<s> Fundin-Dark Stonewarden </s>
+<s> Hilda Grudgebearer the Bold </s>
+<s> Hadrin Hammerfall </s>
+<s> Balin Earthborn </s>
+<s> Norin II </s>
+<s> Fundin the Stout </s>
+<s> Balin Bearer the Bold </s>
+<s> Otta-Storm Ironfist </s>
+<s> Bofri Brightgrim </s>
+<s> Helja the Bold </s>
+<s> Runa the Bold </s>
+<s> Zagrim-Hammer Darkpick </s>
+<s> Eira III </s>
+<s> Yorvik Thane </s>
+<s> Ulgrim-Broad Darkpick </s>
+<s> Runa Anvilbrow </s>
+<s> Zagrim Grip </s>
+<s> Rurik Dottir </s>
+<s> Helja-Anvil Emberforge </s>
+<s> Ulgrim Boulderstride </s>
+<s> Marnir Stride </s>
+<s> Balin II </s>
+<s> Bofri Forge </s>
+<s> Hadrin-Rune Alebraider </s>
+<s> Dwalin III </s>
+<s> Gorin III </s>
+<s> Hadrin Deepdelver II </s>
+<s> Wulfram-Bright Grudgebearer </s>
+<s> Wulfram III </s>
+<s> Orik Rockdelver </s>
+<s> Grimli III </s>
+<s> Marnir Shield </s>
+<s> Grimli Helm </s>
+<s> Eira the Bold </s>
+<s> Bofri-Ore Ironfist </s>
+<s> Kazrik Rockmantle </s>
+<s> Wulfram Darkpick </s>
+<s> Bruni Axe III </s>
+<s> Wulfram Grudgebearer </s>
+<s> Gorin the Stout </s>
+<s> Norin-Ember Boulderstride </s>
+<s> Vorstag the Bold </s>
+<s> Dwalin Born </s>
+<s> Otta-Bright Emberforge </s>
+<s> Eira-Frost Hammerfall </s>
+<s> Bryn son </s>
+<s> Tordek Stone-axeaxe </s>
+<s> Varrik Anvilrik </s>
+<s> Norin-Grudge Earthborn </s>
+<s> Lorin the Bold </s>
+<s> Zagrim Coalbraid </s>
+<s> Marnir Stonehelm </s>
+<s> Ulgrim Earthbreaker </s>
+<s> Stigrim-Stone Alebraider </s>
+<s> Wulfram son </s>
+<s> Wulfram Axe son </s>
+<s> Zagrim Goldbeard </s>
+<s> Wulfram son </s>
+<s> Orik-Broad Rockmantle </s>
+<s> Balin Darkpick </s>
+<s> Hadrin Stonehelm </s>
+<s> Lorin Bouldergrip </s>
+<s> Otta-Stout Stonehelm </s>
+<s> Korin-Hammer Coalbraid </s>
+<s> Sigrid son </s>
+<s> Yorvik Deepdelver </s>
+<s> Stigrim Anvilbraid </s>
+<s> Eira Ironfist </s>
+<s> Otta-Beard Coalbraid </s>
+<s> Hadrin Rockmantle </s>
+<s> Hilda the Stout </s>
+<s> Fundin-Brow Gemcutter </s>
+<s> Grimli helmrik </s>
+<s> Varrik-Grudge Oreshaper </s>
+<s> Hadrin Forgerik </s>
+<s> Kazrik-Boulder Boulderstride </s>
+<s> Marnir Brow </s>
+<s> Yorvik son </s>
+<s> Vorstag Emberbeard </s>
+<s> Balin Mithrilhand the Stout </s>
+<s> Rurik Stormgrim </s>
+<s> Marnir Hammer </s>
+<s> Rurik Oreshaper </s>
+<s> Tordek Shield </s>
+<s> Runa-Grudge Hammerfall </s>
+<s> Hilda Tunnelborn III </s>
+<s> Helja Tunnelborn </s>
+<s> Lorin Grim </s>
+<s> Ulgrim Heart </s>
+<s> Balin Kegsplitter II </s>
+<s> Zagrim the Bold </s>
+<s> Eira Rockmantle the Stout </s>
+<s> Ulgrim-Forge Oreshaper </s>
+<s> Hilda the Bold </s>
+<s> Rurik-Forge Runeaxe </s>
+<s> Orik Breaker </s>
+<s> Helja Stormbrow </s>
+<s> Fundin son </s>
+<s> Thorin III </s>
+<s> Ulgrim Axe </s>
+<s> Bruni Pick </s>
+<s> Dorin Gemcutter </s>
+<s> Eira III </s>
+<s> Norin II </s>
+<s> Thorin Emberforge II </s>
+<s> Gorin Mantle </s>
+<s> Bryn Grim </s>
+<s> Ulgrim III </s>
+<s> Varrik Coalbraid </s>
+<s> Rurik Born </s>
+<s> Bryn Hammer the Stout </s>
+<s> Fundin Heart </s>
+<s> Fundin II </s>
+<s> Balin Oreshaper </s>
+<s> Norin-Shield Grudgebearer </s>
+<s> Eira Pick </s>
+<s> Tordek Breaker </s>
+<s> Hilda Deepdelver </s>
+<s> Norin Fist </s>
+<s> Sigrid Bearer </s>
+<s> Wulfram Braid </s>
+<s> Zagrim-Grudge Deepdelver </s>
+<s> Wulfram Grudgefist </s>
+<s> Hadrin II </s>
+<s> Zagrim II </s>
+<s> Kazrik Fall </s>
+<s> Orik Darkbreaker </s>
+<s> Fara Irongrip </s>
+<s> Balin-Ember Ironfist </s>
+<s> Hilda Darkpick </s>
+<s> Helja Shaper </s>
+<s> Hilda Grudgefist </s>
+<s> Fara Goldthane </s>
+<s> Norin-Shield Grudgebearer the Bold </s>
+<s> Dwalin the Bold </s>
+<s> Fundin Kegsplitter </s>
+<s> Helja Anvilheart </s>
+<s> Sigrid Grip </s>
+<s> Norin Oreshaper </s>
+<s> Runa Goldbeard the Stout </s>
+<s> Lorin Earthborn </s>
+<s> Ulgrim-Earth Earthborn </s>
+<s> Bryn-Dark Runehammer </s>
+<s> Fara III </s>
+<s> Marnir Stride the Stout </s>
+<s> Dorin the Stout </s>
+<s> Bofri Beardborn </s>
+<s> Balin Grudgebearer </s>
+<s> Tordek the Stout </s>
+<s> Dorin Pick the Bold </s>
+<s> Fundin Boulderbearer </s>
+<s> Bryn-Earth Boulderstride </s>
+<s> Hilda Oreshaper </s>
+<s> Eira Frostbreaker </s>
+<s> Marnir Shieldthane </s>
+<s> Yorvik Beard </s>
+<s> Hadrin III </s>
+<s> Tordek Shield the Stout </s>
+<s> Bofri-Brow Frostshield </s>
+<s> Ulgrim Pick </s>
+<s> Vorstag son </s>
+<s> Fundin Shaper </s>
+<s> Fundin Stormbrow </s>
+<s> Varrik Alebraider son </s>
+<s> Yorvik Earthborn </s>
+<s> Balin-Broad Rockmantle </s>
+<s> Bryn Sson </s>
+<s> Runa-Ore Tunnelborn </s>
+<s> Tordek Thane </s>
+<s> Bryn II </s>
+<s> Marnir II </s>
+<s> Marnir Anvilheart the Bold </s>
+<s> Helja Rik son </s>
+<s> Kazrik Breaker </s>
+<s> Runa Braid II </s>
+<s> Wulfram II </s>
+<s> Tordek Anvilforge </s>
+<s> Fara son </s>
+<s> Vorstag Hammershaper </s>
+<s> Eira Mantle </s>
+<s> Runa the Stout </s>
+<s> Helja Coalbraid </s>
+<s> Yorvik Mithrilhand </s>
+<s> Yorvik Stormbrow </s>
+<s> Bofri Deepbreaker </s>
+<s> Wulfram Brightmantle </s>
+<s> Fundin III </s>
+<s> Dorin-Anvil Kegsplitter </s>
+<s> Rurik Runeaxe </s>
+<s> Bryn Boulderbeard </s>
+<s> Fara Brightbraid </s>
+<s> Helja Thane </s>
+<s> Norin the Stout </s>
+<s> Helja Sson the Bold </s>
+<s> Lorin son </s>
+<s> Ulgrim Runeaxe </s>
+<s> Yorvik Runepick </s>
+<s> Bruni the Stout </s>
+<s> Vorstag son </s>
+<s> Wulfram-Rune Gemcutter </s>
+<s> Runa-Bright Mithrilhand </s>
+<s> Thorin II </s>
+<s> Runa Brow </s>
+<s> Otta Heart </s>
+<s> Fundin Earthborn </s>
+<s> Sigrid Shieldrik </s>
+<s> Balin son </s>
+<s> Otta Delver </s>
+<s> Bruni Mantle II </s>
+<s> Fara son </s>
+<s> Helja Deepdelver </s>
+<s> Hadrin Grudgebearer </s>
+<s> Bofri Brightbeard </s>
+<s> Eira Grudgebreaker </s>
+<s> Vorstag Grim </s>
+<s> Eira Forge </s>
+<s> Thorin-Ore Boulderstride </s>
+<s> Bruni Beard </s>
+<s> Vorstag Broadborn </s>
+<s> Bryn-Anvil Ironfist </s>
+<s> Wulfram II </s>
+<s> Hilda Stormshaper </s>
+<s> Varrik Hammerfall </s>
+<s> Ulgrim Shield the Stout </s>
+<s> Otta Hammerfall </s>
+<s> Orik-Ore Runeaxe </s>
+<s> Fundin Mithrilhand </s>
+<s> Fara-Beard Darkpick </s>
+<s> Helja-Ember Runehammer </s>
+<s> Orik II </s>
+<s> Dwalin Brightgrip </s>
+<s> Norin Stoneheart </s>
+<s> Yorvik Stormbrow II </s>
+<s> Lorin Stormbrow </s>
+<s> Grimli Ironfist </s>
+<s> Dwalin Mantle </s>
+<s> Helja-Bright Tunnelborn </s>
+<s> Eira Brightstride </s>
+<s> Thorin Golddelver </s>
+<s> Balin Grudgethane </s>
+<s> Dorin-Broad Darkpick </s>
+<s> Otta Heart III </s>
+<s> Helja the Stout </s>
+<s> Orik Mithrilhand </s>
+<s> Grimli helmshaper </s>
+<s> Orik Sson </s>
+<s> Hilda-Ore Grudgebearer </s>
+<s> Grimli III </s>
+<s> Hadrin-Broad Hammerfall </s>
+<s> Bryn-Frost Stonehelm the Stout </s>
+<s> Varrik Mithrilhand </s>
+<s> Varrik Deepdelver III </s>
+<s> Ulgrim II </s>
+<s> Wulfram the Bold </s>
+<s> Zagrim Kegsplitter </s>
+<s> Zagrim the Bold </s>
+<s> Marnir the Stout </s>
+<s> Thorin Irondottir </s>
+<s> Thorin Alebraider </s>
+<s> Vorstag Shieldfist </s>
+<s> Fara Stone-axehammer </s>
+<s> Norin Emberforge the Stout </s>
+<s> Otta-Grudge Goldbeard </s>
+<s> Kazrik the Bold </s>
+<s> Tordek Thane II </s>
+<s> Helja helmthane </s>
+<s> Bryn-Anvil Tunnelborn </s>
+<s> Grimli the Stout </s>
+<s> Eira Rik </s>
+<s> Sigrid Stonewarden </s>
+<s> Hilda Goldbeard </s>
+<s> Hilda the Bold </s>
+<s> Fundin-Hammer Grudgebearer </s>
+<s> Lorin Grip the Bold </s>
+<s> Hadrin son </s>
+<s> Marnir-Dark Stonewarden </s>
+<s> Fara Grim II </s>
+<s> Dwalin-Bright Ironfist </s>
+<s> Eira the Bold </s>
+<s> Hadrin-Stone Hammerfall </s>
+<s> Sigrid Grim the Bold </s>
+<s> Yorvik-Stone-axe Deepdelver </s>
+<s> Gorin Stonewarden </s>
+<s> Fara Breaker </s>
+<s> Bryn III </s>
+<s> Ulgrim Emberbraid </s>
+<s> Marnir Stormmantle </s>
+<s> Fundin-Stone Anvilheart </s>
+<s> Hadrin Forge </s>
+<s> Stigrim Fall </s>
+<s> Thorin Beardhelm </s>
+<s> Zagrim Goldbeard the Stout </s>
+<s> Fundin-Hammer Emberforge </s>
+<s> Otta Pick </s>
+<s> Hadrin Forgemantle </s>
+<s> Thorin Runeaxe son </s>
+<s> Dwalin Orebrow </s>
+<s> Yorvik Goldbrow </s>
+<s> Eira Axe </s>
+<s> Grimli Thane </s>
+<s> Gorin Fist </s>
+<s> Orik Stonedelver </s>
+<s> Lorin-helm Boulderstride </s>
+<s> Lorin the Bold </s>
+<s> Helja-Coal Runeaxe </s>
+<s> Dorin the Bold </s>
+<s> Thorin II </s>
+<s> Lorin Ironfist </s>
+<s> Orik-Frost Boulderstride </s>
+<s> Tordek Grip </s>
+<s> Varrik Grudgebraid </s>
+<s> Runa Braid III </s>
+<s> Norin the Bold </s>
+<s> Hadrin-Beard Goldbeard </s>
+<s> Varrik son </s>
+<s> Fara Runeaxe </s>
+<s> Grimli Braid the Bold </s>
+<s> Wulfram-Frost Tunnelborn </s>
+<s> Dorin-Boulder Deepdelver </s>
+<s> Bryn-Iron Stonewarden </s>
+<s> Varrik Thane </s>
+<s> Dwalin Mantle II </s>

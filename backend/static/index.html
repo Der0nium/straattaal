@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D&D Dwarf Name Generator</title>
+    <link rel="stylesheet" href="static/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>D&D Dwarf Name Generator</h1>
+      <div class="controls">
+        <label for="num_names">Number of names:</label>
+        <input
+          type="number"
+          id="num_names"
+          name="num_names"
+          value="5"
+          min="1"
+        />
+
+        <label for="creativity">Creativity (Temperature):</label>
+        <input
+          type="range"
+          id="creativity"
+          name="creativity"
+          min="0.1"
+          max="2.0"
+          value="1.0"
+          step="0.1"
+          oninput="updateTempLabel(this.value)"
+        />
+        <span id="temp-value">1.0</span>
+
+        <button id="generate-btn">Generate Names</button>
+      </div>
+
+      <div class="words-container" id="words-container"></div>
+
+      <h2>Starred Names</h2>
+      <div class="starred-container" id="starred-container"></div>
+    </div>
+
+    <script>
+      let starredNames = [];
+
+      function updateTempLabel(value) {
+        document.getElementById("temp-value").textContent = value;
+      }
+
+      function updateStarredContainer() {
+        const starredContainer = document.getElementById("starred-container");
+        starredContainer.innerHTML = "";
+        starredNames.forEach((name) => {
+          const nameElement = document.createElement("div");
+          nameElement.className = "word-item starred";
+          nameElement.textContent = name;
+          starredContainer.appendChild(nameElement);
+        });
+      }
+
+      document.getElementById("generate-btn").addEventListener("click", function () {
+        const numNames = document.getElementById("num_names").value;
+        const creativity = document.getElementById("creativity").value;
+        fetch(`/generate?num_names=${numNames}&temperature=${creativity}`)
+          .then((response) => response.json())
+          .then((data) => {
+            const wordsContainer = document.getElementById("words-container");
+            wordsContainer.innerHTML = "";
+            data.forEach((name) => {
+              const nameElement = document.createElement("div");
+              nameElement.className = "word-item";
+              nameElement.textContent = name;
+              nameElement.addEventListener("click", function () {
+                nameElement.classList.toggle("starred");
+                if (nameElement.classList.contains("starred")) {
+                  starredNames.push(name);
+                } else {
+                  starredNames = starredNames.filter((n) => n !== name);
+                }
+                updateStarredContainer();
+              });
+              wordsContainer.appendChild(nameElement);
+            });
+          })
+          .catch((error) => console.error("Error:", error));
+      });
+    </script>
+  </body>
+</html>

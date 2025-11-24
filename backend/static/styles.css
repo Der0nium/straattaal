@@ -1,0 +1,98 @@
+body {
+    font-family: 'Cinzel', 'Georgia', serif; /* Fantasy-style font */
+    background-color: #2b2b2b; /* Dark stone background */
+    color: #f0e6d2; /* Light parchment text color */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #3b3b3b; /* Darker stone-like container */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    border: 2px solid #8b7d6b; /* Stone-like border */
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 32px;
+    color: #ffd700; /* Gold-ish for title */
+    text-shadow: 2px 2px 4px #000;
+}
+
+.controls {
+    margin-bottom: 25px;
+}
+
+.controls label {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.controls input {
+    margin-right: 20px;
+    padding: 6px;
+    font-size: 16px;
+    border: 1px solid #8b7d6b;
+    border-radius: 4px;
+    background-color: #555;
+    color: #f0e6d2;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: #8b4513; /* Dark wood / earthy button */
+    color: #ffd700;
+    border: 1px solid #5a2e0c;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000;
+}
+
+button:hover {
+    background-color: #a0522d;
+}
+
+.words-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.word-item {
+    background: #5a5a5a; /* Stone-colored tiles */
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    border: 1px solid #8b7d6b;
+    font-family: 'Cinzel', 'Georgia', serif;
+}
+
+.word-item:hover {
+    transform: scale(1.05);
+    background: #6b6b6b;
+}
+
+.word-item.starred {
+    background: #b8860b; /* Gold / treasured name */
+    color: #fff;
+    border: 1px solid #ffd700;
+    text-shadow: 1px 1px 2px #000;
+}
+
+.starred-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}

@@ -1,0 +1,355 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": {
+    "strategy": "BatchLongest",
+    "direction": "Right",
+    "pad_to_multiple_of": null,
+    "pad_id": 0,
+    "pad_type_id": 0,
+    "pad_token": "<pad>"
+  },
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<pad>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<s>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "</s>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<unk>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 4,
+      "content": "<mask>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "ByteLevel",
+    "add_prefix_space": false,
+    "trim_offsets": true,
+    "use_regex": true
+  },
+  "post_processor": null,
+  "decoder": {
+    "type": "ByteLevel",
+    "add_prefix_space": true,
+    "trim_offsets": true,
+    "use_regex": true
+  },
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "<unk>",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "<pad>": 0,
+      "<s>": 1,
+      "</s>": 2,
+      "<unk>": 3,
+      "<mask>": 4,
+      "-": 5,
+      "/": 6,
+      "<": 7,
+      ">": 8,
+      "A": 9,
+      "B": 10,
+      "C": 11,
+      "D": 12,
+      "E": 13,
+      "F": 14,
+      "G": 15,
+      "H": 16,
+      "I": 17,
+      "K": 18,
+      "L": 19,
+      "M": 20,
+      "N": 21,
+      "O": 22,
+      "P": 23,
+      "R": 24,
+      "S": 25,
+      "T": 26,
+      "U": 27,
+      "V": 28,
+      "W": 29,
+      "Y": 30,
+      "Z": 31,
+      "a": 32,
+      "b": 33,
+      "c": 34,
+      "d": 35,
+      "e": 36,
+      "f": 37,
+      "g": 38,
+      "h": 39,
+      "i": 40,
+      "j": 41,
+      "k": 42,
+      "l": 43,
+      "m": 44,
+      "n": 45,
+      "o": 46,
+      "p": 47,
+      "r": 48,
+      "s": 49,
+      "t": 50,
+      "u": 51,
+      "v": 52,
+      "w": 53,
+      "x": 54,
+      "y": 55,
+      "z": 56,
+      "Ġ": 57,
+      "</": 58,
+      "Ġ</": 59,
+      "ri": 60,
+      "ar": 61,
+      "ĠB": 62,
+      "er": 63,
+      "or": 64,
+      "rin": 65,
+      "ĠS": 66,
+      "ld": 67,
+      "orin": 68,
+      "on": 69,
+      "un": 70,
+      "he": 71,
+      "ĠSt": 72,
+      "ĠH": 73,
+      "gri": 74,
+      "ĠG": 75,
+      "II": 76,
+      "st": 77,
+      "rik": 78,
+      "ĠD": 79,
+      "ĠR": 80,
+      "al": 81,
+      "ra": 82,
+      "ĠF": 83,
+      "de": 84,
+      "ĠBo": 85,
+      "grim": 86,
+      "ear": 87,
+      "in": 88,
+      "ro": 89,
+      "the": 90,
+      "Ġthe": 91,
+      "ĠT": 92,
+      "ĠII": 93,
+      "ge": 94,
+      "ha": 95,
+      "ĠE": 96,
+      "ĠO": 97,
+      "ut": 98,
+      "ĠV": 99
+    },
+    "merges": [
+      [
+        "<",
+        "/"
+      ],
+      [
+        "Ġ",
+        "</"
+      ],
+      [
+        "r",
+        "i"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "Ġ",
+        "B"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "ri",
+        "n"
+      ],
+      [
+        "Ġ",
+        "S"
+      ],
+      [
+        "l",
+        "d"
+      ],
+      [
+        "o",
+        "rin"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "u",
+        "n"
+      ],
+      [
+        "h",
+        "e"
+      ],
+      [
+        "ĠS",
+        "t"
+      ],
+      [
+        "Ġ",
+        "H"
+      ],
+      [
+        "g",
+        "ri"
+      ],
+      [
+        "Ġ",
+        "G"
+      ],
+      [
+        "I",
+        "I"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "ri",
+        "k"
+      ],
+      [
+        "Ġ",
+        "D"
+      ],
+      [
+        "Ġ",
+        "R"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "r",
+        "a"
+      ],
+      [
+        "Ġ",
+        "F"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "ĠB",
+        "o"
+      ],
+      [
+        "gri",
+        "m"
+      ],
+      [
+        "e",
+        "ar"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "r",
+        "o"
+      ],
+      [
+        "t",
+        "he"
+      ],
+      [
+        "Ġ",
+        "the"
+      ],
+      [
+        "Ġ",
+        "T"
+      ],
+      [
+        "Ġ",
+        "II"
+      ],
+      [
+        "g",
+        "e"
+      ],
+      [
+        "h",
+        "a"
+      ],
+      [
+        "Ġ",
+        "E"
+      ],
+      [
+        "Ġ",
+        "O"
+      ],
+      [
+        "u",
+        "t"
+      ],
+      [
+        "Ġ",
+        "V"
+      ]
+    ]
+  }
+}
